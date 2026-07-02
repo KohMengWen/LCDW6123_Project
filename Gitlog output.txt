@@ -1,0 +1,6 @@
+* 7c0b93e docs: add documentation header, usage instructions, and sample test cases
+* 31ae860 fix: add input validation and error handling (negative values, divide-by-zero, invalid stats)
+* 944e7a2 feat: add post-type weighting (switch) and engagement rating classification (if/else)
+* e85f841 feat: implement engagement rate calculation logic
+* fa54018 feat: add basic program skeleton with menu loop and input handling
+* 8c36f66 docs: outline project purpose, inputs/outputs (connects to Part 1 Facebook poster)
